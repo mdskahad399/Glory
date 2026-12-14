@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  TOM_ BR RANK GLORY — Guest Generator (Ultra-Fast Parallel + MXL Core)
+#  AHA_ BR RANK GLORY — Guest Generator (Ultra-Fast Parallel + MXL Core)
 #  Drop-in replacement for guest_generator.py
 #  Public API:
 #      - AccountGenerator.generate_batch(...)
@@ -268,7 +268,7 @@ def gen_password():
 
 
 def gen_nickname():
-    """Free Fire nickname: TOM_ followed by four random superscript digits."""
+    """Free Fire nickname: AHA_ followed by four random superscript digits."""
     superscript = {
         '0': '\u2070', '1': '\u00b9', '2': '\u00b2', '3': '\u00b3',
         '4': '\u2074', '5': '\u2075', '6': '\u2076', '7': '\u2077',
@@ -276,7 +276,7 @@ def gen_nickname():
     }
     digits = ''.join(random.choice(string.digits) for _ in range(4))
     suffix = ''.join(superscript[d] for d in digits)
-    return ('TOM_' + suffix).encode('utf-8')
+    return ('AHA_' + suffix).encode('utf-8')
 
 
 def pick_unique_ips(region_upper, count):
